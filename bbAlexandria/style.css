@@ -206,7 +206,7 @@ a:hover {
 /* ===== Botão de voltar ===== */
 .btn-voltar {
     display: inline-block;
-    background-color: #e74c3c;
+    background-color: #bd2717 !important;
     color: white;
     padding: 10px 20px;
     text-decoration: none;
@@ -236,4 +236,12 @@ a:hover {
 
 .btn-inicio:hover {
     background-color: #1a242f;
+}
+
+/* ===== Botão de alterar/excluir ===== */
+.botoes {
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  gap: 15px; /* espaço entre os botões */
+  margin-top: 20px;
 }

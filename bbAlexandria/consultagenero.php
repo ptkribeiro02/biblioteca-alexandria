@@ -50,7 +50,7 @@
     <?php endif; ?>
 
     <br><br>
-    <a href="consulta.html" class="btn-voltar"> Voltar à busca</a>
+    <a href="consultarlivros.html" class="btn-voltar"> Voltar à busca</a>
 
         <br><br>
         <a href="index.html" class="btn-inicio">🏠 Ir para o Início</a>

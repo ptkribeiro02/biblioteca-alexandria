@@ -37,5 +37,24 @@
     <?php else: ?>
         <p>Nenhum livro encontrado.</p>
     <?php endif; ?>
+
+        
+    
+        
+        
+
+    <div class="botoes">
+        <a href="#" class="btn-alterar">Alterar</a>
+        <a href="#" class="btn-excluir">Excluir</a>
+    </div>
+    <br><br>
+    <a href="consultarlivros.html" class="btn-voltar"> Voltar à busca</a>
+
+        
+        <a href="index.html" class="btn-inicio">🏠 Ir para o Início</a>
+
+    
+
+
 </body>
 </html>
